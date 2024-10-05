@@ -2,16 +2,6 @@
 
 This wiki provides comprehensive documentation for our starter template. Here you'll find detailed guides, architectural overviews, and best practices for using and contributing to the project.
 
-## Table of Contents
-
-- [Getting Started](1.-Getting-Started.md)
-- [Architecture Overview](2.-Architecture-Overview.md)
-- [Multi-Tenant Approach](3.-Multi‐Tenancy-Approach.md)
-- [Angular Components](4.-Angular-Components.md)
-- [Supabase Integration](5.-Supabase-Integration.md)
-- [Contributing Guidelines](7.-Contributing-Guidelines.md)
-- [Troubleshooting](8.-Troubleshooting.md)
-
 
 ## Purpose
 
