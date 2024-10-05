@@ -1,4 +1,4 @@
-# Welcome to the Multi-Tenant Angular 18 Starter Wiki
+# Welcome to the Angular Supastarter Wiki
 
 This wiki provides comprehensive documentation for our starter template. Here you'll find detailed guides, architectural overviews, and best practices for using and contributing to the project.
 
